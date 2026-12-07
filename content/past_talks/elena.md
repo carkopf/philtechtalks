@@ -3,15 +3,14 @@ title = 'November 24: Elena Scalcon (University of Parma)'
 date = 2026-11-24T10:00:10+01:00
 draft = false
 hideMeta = true
-summary = "Topic to be announced"
+summary = "How medical AI threatens informed consent, and whether sector-specific EU rules can help"
 +++
 
 #### Title
-TBA
+Informed Consent in the Age of Medical AI: Potential Antidotes to the Revival of Paternalism in Medicine
 
 #### Abstract
-
-TBA
+Informed consent is a paramount ethical and legal principle of modern medicine, marking the shift from a traditionally paternalistic approach to a patient-centred model of care, based on shared decision-making and the active engagement of patients in their own care pathways. Crucial to this paradigm is the right to information, which serves to rebalance the knowledge asymmetry within the doctor-patient dynamic and enables patients to express truly autonomous choices. Yet, the increasing integration of AI-driven technologies into healthcare risks reversing this trajectory, leading to the revival of paternalism in medicine. Despite the benefits for patient care, the opacity of algorithms – which often renders their outputs inexplicable – undermines the very foundation of informed consent. Indeed, if physicians cannot fully comprehend the steps an AI system takes to arrive at a diagnosis or treatment recommendation, they are ill-equipped to communicate transparently with patients, who in turn are deprived of the understanding necessary for genuinely free and informed consent. This may lead patients either to excessively rely on doctors’ decisions or, conversely, to overestimate the accuracy and neutrality of AI-generated outputs. Turning to the EU regulatory framework, the AI Act introduces requirements for human oversight, transparency, and disclosure obligations regarding the use of AI systems that may mitigate these concerns. However, due to its horizontal nature, it fails to address the specificities related to the impact of clinical AI applications on the doctor-patient relationship, relegating patients to the margins of the regulatory process and disregarding critical issues, such as informed consent and patients’ rights more broadly. After identifying existing regulatory gaps, the presentation assesses whether a sector-specific approach to the EU governance of Medical AI – as recently attempted in Italy and France, both of which have adopted legislative acts introducing targeted safeguards in this field – offers a promising way forward.
 
 #### About [Elena](https://personale.unipr.it/en/ugovdocenti/person/220969)
-Elena Scalcon is a contract lecturer in the Department of Medicine and Surgery and a research grant holder in the Department of Law, Politics and International Studies at the University of Parma, where she works in constitutional and public law. Her research sits at the intersection of bioethics and health law, covering embryo and organ donation, xenotransplantation, end-of-life decision-making, digital health, and the cybersecurity of medical devices. She teaches Elements of Bioethics in the Midwifery programme and Law and Disability in the Social Work programme.
+Elena Scalcon is a Postdoctoral Researcher in Constitutional Law at the Department of Law, Politics and International Studies, University of Parma (Italy). Her research interests are mainly in the area of biolaw and bioethics, from a constitutional perspective. To date, she has focused on the legal and ethical issues related to organ transplantation, end-of-life decisions, reproductive rights, and digital technologies in healthcare, with particular attention to medical AI and its impact on informed consent and patient autonomy. She is also organisational coordinator and member of the University Center for Bioethics of the University of Parma, and contributes to the editorial activities of BioLaw Journal.
