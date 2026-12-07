@@ -4,7 +4,6 @@ date = 2026-11-24T10:00:10+01:00
 draft = false
 hideMeta = true
 summary = "Topic to be announced"
-weight = 80
 +++
 
 #### Title

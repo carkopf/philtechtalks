@@ -9,18 +9,11 @@
     <lastBuildDate>Tue, 13 Apr 2027 10:00:10 +0200</lastBuildDate>
     <atom:link href="https://philtechtalks.netlify.app/upcoming/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>November 24: Elena Scalcon (University of Parma)</title>
-      <link>https://philtechtalks.netlify.app/upcoming/elena/</link>
-      <pubDate>Tue, 24 Nov 2026 10:00:10 +0100</pubDate>
-      <guid>https://philtechtalks.netlify.app/upcoming/elena/</guid>
-      <description>Topic to be announced</description>
-    </item>
-    <item>
       <title>December 15: Julia Pelger (University of Washington)</title>
       <link>https://philtechtalks.netlify.app/upcoming/julia_p/</link>
       <pubDate>Tue, 15 Dec 2026 10:00:10 +0100</pubDate>
       <guid>https://philtechtalks.netlify.app/upcoming/julia_p/</guid>
-      <description>Topic to be announced</description>
+      <description>Why extractivism needs a definition, and how reading it as structural injustice supplies one</description>
     </item>
     <item>
       <title>January 26: Ellen Svensson (Stockholm University)</title>
