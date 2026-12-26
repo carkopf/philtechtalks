@@ -4,7 +4,6 @@ date = 2026-12-15T10:00:10+01:00
 draft = false
 hideMeta = true
 summary = "Why extractivism needs a definition, and how reading it as structural injustice supplies one"
-weight = 85
 +++
 
 #### Title
