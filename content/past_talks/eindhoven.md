@@ -4,7 +4,6 @@ date = 2024-11-08T10:51:10+01:00
 draft = false
 hideMeta = true
 summary = "with Carlos Zednik"
-url = "/workshop/"
 +++
 
 
